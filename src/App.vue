@@ -11,12 +11,12 @@
 </template>
 
 <script>
-import {store} from './store.js'
-import AddFruitForm from './components/AddFruitForm.vue';
-import EditFruitForm from './components/EditFruitForm.vue';
-import FruitList from './components/FruitList.vue';
-import FruitCart from './components/FruitCart.vue';
-import TotalPrice from './components/TotalPrice.vue';
+import {store} from '@/store.js'
+import AddFruitForm from '@/components/AddFruitForm.vue';
+import EditFruitForm from '@/components/EditFruitForm.vue';
+import FruitList from '@/components/FruitList.vue';
+import FruitCart from '@/components/FruitCart.vue';
+import TotalPrice from '@/components/TotalPrice.vue';
 
 export default{
   name:'App',

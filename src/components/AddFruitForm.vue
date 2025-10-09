@@ -21,7 +21,7 @@
 
 <script>
 import {reactive} from 'vue'
-import {store} from '../store.js'
+import {store} from '@/store.js'
 
 export default{
     name:'AddFruitForm',

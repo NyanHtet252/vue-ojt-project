@@ -1,7 +1,7 @@
 <template>
     <div class="form-box edit">
         <h2>Edit Fruit</h2>
-        <form @submit.prevent="updateFruit">
+        <form @submit.prevent="store.editFruit(store.selectedFruit)">
             <div>
                 <label>Name:</label>
                 <input type="text" v-model="store.selectedFruit.name">
@@ -26,10 +26,9 @@ import {store} from '@/store.js'
 export default{
     name:'EditFruitForm',
     setup(){
-        const updateFruit=()=>{
-            store.editFruit(store.selectedFruit)
+        return {
+            store
         }
-        return {store,updateFruit}
     }
 }
 </script>

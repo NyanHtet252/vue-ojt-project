@@ -11,7 +11,7 @@
             <div class="form-group">
                 <input type="text" v-model="author" placeholder="Author" class="form-control mt-2 p-6">
             </div>
-            <button type="button" @click="addBookToList" class="btn btn-secondary mt-2"> + Add</button>
+            <button type="button" @click="addBookToList" class="btn btn-secondary mt-2 mb-5"> + Add</button>
         </form>
     </div>
 </template>
